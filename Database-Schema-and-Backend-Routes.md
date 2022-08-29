@@ -62,6 +62,6 @@
 `POST /api/tickets`
 * Purchase a ticket or tickets for an event
 
-`DELETE /api/tickets/:eventId
+`DELETE /api/tickets/:eventId`
 * Delete registration for an event
 
