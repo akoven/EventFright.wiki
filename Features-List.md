@@ -39,5 +39,5 @@
 * Code snippets to highlight the best code
 
 ### 8. Bonus Features
-Locations for event venues are displayed on a map provided by google maps
+Locations for event venues are displayed on a map provided by google maps and a search feature for finding an event
 
