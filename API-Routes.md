@@ -20,3 +20,9 @@
 * POST '/api/tickets' purchase a ticket(s) for an event
 * DELETE '/api/tickets/eventId' cancel registration for an event
 
+### Bookmark events/Likes
+* GET '/api/favorite-events' get a list of bookmarked events
+* POST '/api/favorite-events' like an event
+* DELETE '/api/favorite-events/eventId' remove an event from the favorite's list
+
+
