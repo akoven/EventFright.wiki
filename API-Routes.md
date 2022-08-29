@@ -16,3 +16,7 @@
 * DELETE '/api/categories/categoryId' delete a category
 
 ### Registration
+* GET '/api/tickets' get a list of events that the user has purchased tickets for
+* POST '/api/tickets' purchase a ticket(s) for an event
+* DELETE '/api/tickets/eventId' cancel registration for an event
+
