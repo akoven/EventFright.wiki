@@ -1,3 +1,3 @@
-Welcome to the EventFright wiki!
+Welcome to the Event Fright wiki!
 
 As a logged in user, you will be able to create, update or delete your own event posts. You will also be able to see events posted by other users on your home page and browse for other events by category type. Easily create a new event by providing an event title, category, location, and date/time via an easy to use calendar feature. If you see an event you like, click the "like" button to save the event in your "likes" category. A logged in user will also be able to purchase tickets or make a reservation for an event(s) via an easy to use UI. The user will be able to see confirmation of their order(s) on the order page, displaying the date, time and location of the event. A logged in user will also be able to cancel their registration and make a new one.
