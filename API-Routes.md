@@ -10,4 +10,9 @@
 * DELETE '/api/event/eventId' delete an event that belongs to the logged in user 
 
 ### Categories
-* GET
+* GET '/api/categories' get all categories(entertainment, food and drink, ghost tours, Halloween events, kid friendly events)
+* POST '/api/categories' add a new category
+* PUT/Patch '/api/categories/categoryId' edit a category
+* DELETE '/api/categories/categoryId' delete a category
+
+### Registration
