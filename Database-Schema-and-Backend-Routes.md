@@ -1,5 +1,5 @@
 # Database Schema
-![EventFright](https://user-images.githubusercontent.com/89858837/187303050-0b22bca3-8417-4646-a6b2-6d2914f09b8d.png)
+![EventFright (1)](https://user-images.githubusercontent.com/89858837/187480398-9428d265-a5d9-4490-8486-2187f5ca7228.png)
 
 # Backend Routes
 ## Users
