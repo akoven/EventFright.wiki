@@ -41,7 +41,7 @@
 * As a logged in user, I should be able to select from a list of categories to label my event
   * When I'm on the `/categories` page:
     * I should be able to see all categories
-  * When I'm on the `/categories/:id` page:
+  * When I'm on the `/categories/eventId` page:
     * I should be able to create a custom category
 
 ### Viewing Categories
