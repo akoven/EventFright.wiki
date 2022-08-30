@@ -56,12 +56,24 @@
 * When I'm on the `/categories/:id` page:
     * I should be able to delete a custom category
 
-### Tickets/Registration
+## FauxRegistration
+### Create FauxRegistration
 * When I'm on the `/tickets/:eventId` page:
   * I should be able to purchase tickets to an event that another user is hosting
+
+### Post FauxRegistration
+* When I'm on the `/tickets` page:
+  * I should be able to see all events that I have tickets to 
+
+### Delete FauxRegistration
+* When I'm on the `/tickets/:eventId` page:
   * I should be able to delete my registration for an event
 
-### Bookmark/Like events
+## Bookmark/Like events
+### Post Like
 * When I'm on the `/favorite-events` page:
-  * As a logged in user, I would like to be able to like an event
-  * As a logged in user, I would like to be able to remove a like from an event
+  * I should to be able to like an event
+
+### Remove Like
+* When I'm on the `/favorite-events` page:
+  * I should to be able to remove a like from an event
