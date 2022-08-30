@@ -25,6 +25,17 @@
 * Once my event is created I would like to see my event on the homepage feed
 
 ### Edit FauxEvents
+* As a logged in user, I should be able to edit/update my own event(s)
+  * When I'm on the `/events/:id` page:
+    * I can edit my event by changing the title
+    * I can edit my event by changing the description
+    * I can edit my event by changing the venue
+    * I can edit my event by changing the date and time
+
+### Delete FauxEvents
+* As a logged in user, I should be able to delete my own event(s)
+  * When I'm on the `/events/:id` page:
+    * I can delete my event
 
 ### Categories
 * As a logged in user, I would like to be able to select from a list of categories to label my event
