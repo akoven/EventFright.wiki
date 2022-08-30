@@ -17,7 +17,7 @@
     * Log out of my account and be redirected to the login page
 
 ## FauxEvents
-### Create FauxEvents
+### Create and Post FauxEvents
 * As a logged in user, I should be able to create and post my own event(s)
   * When I'm on the `/events` page:
     * I can create a new event by providing the event's title, venue, time/date, and a brief description of the event
