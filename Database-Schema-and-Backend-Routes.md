@@ -36,13 +36,16 @@
 `GET /api/categories`
 * Get all categories
 
-`POST /api/categories`
+`GET /api/categories/:userId`
+* Get all categories for a specific user
+
+`POST /api/categories/:userId`
 * Create a custom category
 
-`PUT /api/categories/:id`
+`PUT /api/categories/:userId/:id`
 * Edit a custom category
 
-`DELETE /api/categories/:id`
+`DELETE /api/categories/:userId/:id`
 * Delete a custom category
 
 # Bookmark events(aka Likes)
