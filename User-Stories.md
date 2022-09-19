@@ -36,6 +36,21 @@
   * When I'm on the `/events/:id` page:
     * I can delete my event
 
+## Venues
+### Create and post a venue
+* As a logged in user, I should be able to add a new venue from the homepage or from the `edit-event/:eventId` page
+  * When I'm on the `/create-venue` page:
+    * I should be able to see the names of all venues that are already available
+    * I should be able to add a new venue by entering a venue name, address, city, state, zipcode, and optional latitude/longitude coordinates
+
+### Edit a venue
+  * When I'm on the `/create-venue` page:
+    * I should be able to edit an existing venue's name, address, city, state, or zipcode. I should also be able to add the optional latitude and longitude inputs
+
+### Delete a venue
+  * When I'm on the `/create-venue` page:
+    * I should be able to delete an existing venue
+
 ## Categories
 ### Create Categories
 * As a logged in user, I should be able to select from a list of categories to label my event
