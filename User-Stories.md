@@ -38,10 +38,10 @@
 
 ## Venues
 ### Create and post a venue
-* As a logged in user, I should be able to add a new venue from the homepage or from the `edit-event/:eventId` page
-  * When I'm on the `/create-venue` page:
-    * I should be able to see the names of all venues that are already available
-    * I should be able to add a new venue by entering a venue name, address, city, state, zipcode, and optional latitude/longitude coordinates
+* As a logged in user, I should be able to add a new venue from the homepage, the `create-event` page, or the `/edit-event/:eventId` page
+  * When I'm on the `/create-venue/:userId` page:
+    * I should be able to see the names of all of my custom venues that are already available
+    * I should be able to add a new venue by entering a venue name, address, city, state, zip code, and optional latitude/longitude coordinates
 
 ### Edit a venue
   * When I'm on the `/create-venue` page:
@@ -54,21 +54,18 @@
 ## Categories
 ### Create Categories
 * As a logged in user, I should be able to select from a list of categories to label my event
-  * When I'm on the `/categories` page:
+* As a logged in user, I should be able to add a new category from the homepage, the `create-event` page, or the `/edit-event/:eventId` page
+  * When I'm on the `/create-category/:userId` page:
     * I should be able to see all categories
-  * When I'm on the `/categories/:id` page:
+  * When I'm on the `/create-category/:userId` page:
     * I should be able to create a custom category
 
 ### Viewing Categories
-* When I'm on the `/categories` page:
-  * As a logged in user I should be able to see my custom category on my event page
-
-### Update Categories
-* When I'm on the `/categories/:id` page:
-    * I should be able to update a custom category
+* When I'm on the `/create-category/:userId` page:
+  * As a logged in user I should be able to see my custom category or categories on my event page
 
 ### Delete Categories
-* When I'm on the `/categories/:id` page:
+* When I'm on the `/create-category/:userId` page:
     * I should be able to delete a custom category
 
 ## Registration
